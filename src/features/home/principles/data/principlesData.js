@@ -2,7 +2,7 @@
     {
       id: '01',
       principleTitle: 'Menos é mais',
-      principleText: 'Simplicidade também é uma escolha técnica: cada elemento deve ter um propósito e contribuir para a experiência.',
+      principleText: 'Simplicidade também é uma escolha técnica: cada elemento deve ter um propósito e contribuir para resolver o problema sem excessos.',
     },
     {
       id: '02',
@@ -11,8 +11,8 @@
     },
     {
       id: '03',
-      principleTitle: 'Trabalhe de forma mais inteligente, não mais árdua.',
-      principleText: 'Sistemas escaláveis, padrões reutilizáveis e automação quando fazem sentido. Para mim, eficiência é encontrar formas inteligentes de reduzir trabalho repetitivo sem abrir mão da qualidade.',
+      principleTitle: 'Trabalhe de forma mais inteligente',
+      principleText: 'Uso IA, automação e padrões reutilizáveis para eliminar trabalho repetitivo e acelerar entregas. Para mim, eficiência é validar rápido e escalar o que funciona sem abrir mão da qualidade.',
     },
     {
       id: '04',

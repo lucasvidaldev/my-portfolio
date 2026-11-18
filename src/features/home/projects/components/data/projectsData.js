@@ -28,7 +28,7 @@
        github: 'https://github.com/jobslucasvidal-design/nexusbjjacademy',
      },
      {
-       id: 'detector',
+       id: 'detectorAI',
        img: ImgDetector,
        eyebrow: 'São Roque - São Paulo - 2026',
        title: 'Detector de Fraudes em Tempo Real com IA',

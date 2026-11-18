@@ -13,7 +13,7 @@ export default function Education() {
         <div className={styles.educationSection}>
           <Tag text="formação acadêmica" />
           <Title line="Minha jornada educacional" highlight="educacional" />
-          <Paragraph text="Minha jornada educacional é marcada por uma busca constante por conhecimento e aprimoramento. Desde os primeiros passos na educação formal até as experiências mais recentes, cada etapa contribuiu para moldar minha visão e habilidades." />
+          <Paragraph text="A base técnica e prática que sustenta a forma como estruturo problemas, desenho interfaces e construo aplicações hoje." />
 
           <div className={styles.educationGrid}>
             {education.map((item) => (

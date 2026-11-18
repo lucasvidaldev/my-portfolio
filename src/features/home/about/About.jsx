@@ -35,8 +35,8 @@ export default function About() {
                 className={styles.aboutSectionMedia}
               />
 
-              <Paragraph text="Sou desenvolvedor focado na construção de aplicações web, com experiência em HTML, CSS, JavaScript e React. Atualmente, também venho aprofundando meus conhecimentos em Python, SQL e desenvolvimento full stack. Gosto de transformar ideias em soluções funcionais, bem estruturadas e estou sempre buscando evoluir tecnicamente por meio de projetos práticos e novos desafios." />
-              <Paragraph text="Minha jornada na programação começou há cerca de um ano e meio e desde então, venho me dedicando ao desenvolvimento de aplicações web e ao aprimoramento constante das minhas habilidades. Gosto de enfrentar desafios técnicos, entender problemas e buscar soluções eficientes, sempre utilizando projetos práticos para transformar conhecimento em experiência." />
+              <Paragraph text="Sempre fui do tipo que gosta de entender como as coisas funcionam e, principalmente, de tirar ideias do papel. Para mim, programar é sobre resolver problemas de um jeito prático e direto — sem complicar o que pode ser simples." />
+              <Paragraph text="Quando desligo o computador, geralmente estou treinando artes marciais, planejando a próxima viagem, pescando ou jogando. Essas coisas acabam refletindo muito no meu jeito de trabalhar: tenho disciplina para manter a constância, paciência para analisar cenários com calma e gosto de testar caminhos diferentes até achar o que dá resultado." />
             </div>
 
             {/* RIGHT */}
@@ -50,11 +50,11 @@ export default function About() {
                 />
                 <InfoItem
                   label="estudos"
-                  text="ADS (Infnet) + Front-end (Origamid)"
+                  text="Análise e Desenvolvimento de Sistemas (Infnet) & Front-end (Origamid)"
                 />
                 <InfoItem
                   label="hobbies"
-                  text="Artes Marciais, Pesca Espotiva, Viagens ,Tecnologia e Games"
+                  text="Artes Marciais, Pesca Esportiva, Viagens, Tecnologia e Games"
                 />
               </dl>
 

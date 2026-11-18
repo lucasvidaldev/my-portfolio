@@ -16,8 +16,8 @@ export default function Intro() {
             highlight="soluções"
           />
           <div className={style.introText}>
-            <Paragraph text="Gosto de transformar problemas complexos em soluções simples, funcionais e bem estruturadas, sempre buscando criar aplicações que ofereçam uma boa experiência para os usuários e facilitem sua manutenção e evolução." />
-            <Paragraph text="Meu foco é criar processos e ferramentas que funcionem na prática, entregando valor de forma consistente e confiável, sem complicações desnecessárias." />
+            <Paragraph text="No dia a dia, combino desenvolvimento full stack com React, Python, SQL e Supabase junto à integração de APIs de LLMs e automações para tirar ideias do papel e colocar aplicações inteligentes no ar rápido." />
+            <Paragraph text="Meu foco é unir código bem estruturado, boa experiência de uso e inteligência aplicada para resolver gargalos reais — criando ferramentas que funcionam na prática, sem complicação desnecessária." />
           </div>
         </div>
       </div>

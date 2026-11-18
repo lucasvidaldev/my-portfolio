@@ -22,12 +22,12 @@ export default function Projects() {
               line="Eis o que eu realmente faço o dia todo"
               highlight="o que eu realmente"
             />
-            <Paragraph text="Atualmente, tenho maior experiência no desenvolvimento front-end, criando interfaces modernas, responsivas e funcionais com foco em usabilidade, performance e qualidade de código. Ao mesmo tempo, venho expandindo meus conhecimentos para o desenvolvimento back-end e construção de aplicações full stack." />
-            <Paragraph text="Atualmente, curso Análise e Desenvolvimento de Sistemas (ADS) pelo Infnet, reforçando minha base técnica e ampliando minha visão como desenvolvedor." />
+            <Paragraph text="Construo aplicações web de ponta a ponta — da interface em React à estrutura de dados e back-end com Python, SQL e Supabase. Meu foco é tirar ideias do papel rápido, usando automação e IA para acelerar o desenvolvimento e resolver problemas reais sem complicação." />
+            <Paragraph text="Mais do que escrever código, gosto de pensar no produto como um todo: entender o que precisa funcionar, estruturar uma solução limpa e colocar no ar algo que gere resultado de verdade para quem usa." />
           </div>
           <div className={style.projectIntro}>
             <Subtitle line="Projetos em Evidência" highlight="em" />
-            <Paragraph text="Aqui estão alguns dos projetos que desenvolvi, aplicando na prática meus conhecimentos em front-end, criando interfaces modernas, funcionais e focadas na experiência do usuário." />
+            <Paragraph text="Aqui estão alguns dos projetos que tirei do papel na prática — unindo experiência de uso, regras de negócio e arquitetura funcional para resolver problemas reais." />
           </div>
           <ProjectNav projects={projects} />
           <ProjectsCards projects={projects} />
