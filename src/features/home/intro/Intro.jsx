@@ -16,8 +16,8 @@ export default function Intro() {
             highlight="soluções"
           />
           <div className={style.introText}>
-            <Paragraph text="No dia a dia, combino desenvolvimento full stack com React, Python, SQL e Supabase junto à integração de APIs de LLMs e automações para tirar ideias do papel e colocar aplicações inteligentes no ar rápido." />
-            <Paragraph text="Meu foco é unir código bem estruturado, boa experiência de uso e inteligência aplicada para resolver gargalos reais — criando ferramentas que funcionam na prática, sem complicação desnecessária." />
+            <Paragraph text="Desenvolvo interfaces web responsivas com React, JavaScript, HTML e CSS, atuando de forma prática da conceção ao deploy. Atualmente expando a minha base em Back-end e Dados (Python, SQL, C# e Java) na graduação em ADS e exploro integrações com APIs de LLMs e automações em projetos pessoais." />
+            <Paragraph text="O meu foco é unir código bem estruturado, boa experiência de uso e inteligência aplicada para resolver problemas reais — criando ferramentas que funcionam na prática, sem complicação desnecessária." />
           </div>
         </div>
       </div>

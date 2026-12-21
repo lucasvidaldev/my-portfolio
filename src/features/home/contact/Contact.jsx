@@ -19,7 +19,7 @@ export default function Contact() {
           <div className={styles.contactBottom}>
             <nav className={styles.contactInfo}>
               <a
-                href="https://www.linkedin.com/in/lucasgoncalves-dev/"
+                href="https://www.linkedin.com/in/lucasvidal98/"
                 target="_blank"
                 rel="noopener noreferrer"
               >

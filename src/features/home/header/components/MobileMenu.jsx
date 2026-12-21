@@ -27,7 +27,7 @@ export default function MobileMenu() {
         <div className={`${styles.mobileMenuFooter}`}>
           <span>FullStack Developer</span>
           <a
-            href="https://www.linkedin.com/in/lucasgoncalves-dev/"
+            href="https://www.linkedin.com/in/lucasvidal98/"
             target="_blank"
             rel="noopener noreferrer"
             className={`${styles.mobileMenuFooterLink}`}

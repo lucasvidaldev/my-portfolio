@@ -45,7 +45,7 @@ export default function Hero() {
           </a>
           <span>São Roque - SP, Brasil</span>
         </div>
-        <span className={styles.heroFooterDev}>AI Builder & Full Stack Engineer</span>
+        <span className={styles.heroFooterDev}>Desenvolvedor de Software | Web & AI</span>
       </div>
     </section>
   );
